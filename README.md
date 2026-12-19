@@ -1,7 +1,7 @@
 # Decision-Evidence-Logs
-All my repostied &amp; frok Decision &amp; Evidence Logs should be update and also for blog and my business oartnee with evedance lise saas.
+A workspace for recording decisions and evidence across TRTT Voyage projects, publishing workflows, and business partnerships.
 
-Captures project decisions with owners, dates, context, and proof links ("Evidence before claims")
+Capture each decision with its owner, date, context, and supporting proof links—following the principle “Evidence before claims.”
 
 ---
 
